@@ -39,13 +39,8 @@ Meta description do post
 |---|---|---|
 | Mastodon | ✅ | Access token de uma aplicação OAuth |
 | Bluesky | ✅ | App Password (AT Protocol) |
-| Threads | ❌ (por agora) | — |
 
 Cada rede é independente: se as variáveis/secrets de uma rede não estiverem definidas, o script simplesmente ignora essa rede e publica só nas demais. Mais importante ainda: o progresso de publicação é rastreado **por rede** em `state.json` (não é "tudo ou nada"). Se a publicação no Mastodon tiver sucesso mas a do Bluesky falhar, a próxima execução tenta de novo **só o Bluesky** — o post não é republicado no Mastodon.
-
-### Sobre o Threads
-
-O Threads (Meta) não tem uma forma simples de publicar sem usar a API oficial do Threads, que exige criar um app no Meta for Developers, vincular uma conta Instagram Business e passar por processo de revisão. Por isso não está incluído por agora — pode ser adicionado depois se você quiser avançar com esse processo.
 
 ## Configuração
 
